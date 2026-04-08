@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "ライオン",
+    "category": "哺乳類",
+    "description": "百獣の王として知られるネコ科の大型肉食獣。群れで生活する。",
+    "imageUrl": "https://placehold.jp/300x200.png?text=Lion"
+  },
+  {
+    "id": 2,
+    "name": "キングペンギン",
+    "category": "鳥類",
+    "description": "南極周辺に生息するペンギンの一種。直立歩行が特徴的。",
+    "imageUrl": "https://placehold.jp/300x200.png?text=Penguin"
+  },
+  {
+    "id": 3,
+    "name": "ニシキヘビ",
+    "category": "爬虫類",
+    "description": "美しい模様を持つ大型のヘビ。主に熱帯雨林に分布する。",
+    "imageUrl": "https://placehold.jp/300x200.png?text=Snake"
+  },
+  {
+    "id": 4,
+    "name": "アマガエル",
+    "category": "両生類",
+    "description": "緑色の小型カエル。水田や湿地でよく見られる。",
+    "imageUrl": "https://placehold.jp/300x200.png?text=Frog"
+  },
+  {
+    "id": 5,
+    "name": "マダイ",
+    "category": "魚類",
+    "description": "高級魚として知られるスズキ目の海水魚。祝い事の料理に使われる。",
+    "imageUrl": "https://placehold.jp/300x200.png?text=Fish"
+  }
+]

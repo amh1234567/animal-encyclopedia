@@ -1,0 +1,17 @@
+{
+  "name": "animal-api",
+  "version": "1.0.0",
+  "description": "動物図鑑アプリ用 REST API",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": ["animals", "express", "api"],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "zod": "^3.24.1"
+  }
+}
